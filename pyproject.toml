@@ -17,10 +17,10 @@ voicecore-console = { workspace = true }
 [dependency-groups]
 dev = [
     "pytest>=9",
-    "pytest-asyncio>=1.4",
+    "pytest-asyncio>=1.5.0",
     "looptime>=0.9",
-    "hypothesis>=6.170",
-    "numpy>=2.5.4",
+    "hypothesis>=6.170.23",
+    "numpy>=2.5.5",
     "matplotlib>=3.11.2",
     "pytest-timeout>=2.4.0",
     "jiwer>=4.0.0",
