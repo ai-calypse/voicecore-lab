@@ -4,7 +4,7 @@ version = "0.1.0"
 description = "VoiceCore console (Step 10, ADR 0005): agents, knowledge sources, builds and publishing"
 requires-python = ">=3.12"
 dependencies = [
-    "fastapi>=0.162.0",
+    "fastapi>=0.165.0",
     "uvicorn>=0.54.0",
     "voicecore",
 ]
