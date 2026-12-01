@@ -13,11 +13,11 @@
     "@voicecore/web-sdk": "workspace:*"
   },
   "devDependencies": {
-    "@playwright/test": "1.64.1",
+    "@playwright/test": "1.65.1",
     "@types/ws": "^8.18.2",
     "@voicecore/protocol": "workspace:*",
-    "vite": "8.3.5",
-    "ws": "8.22.0",
-    "vitest": "5.0.5"
+    "vite": "8.4.0",
+    "ws": "8.23.1",
+    "vitest": "5.1.2"
   }
 }
