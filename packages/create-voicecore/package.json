@@ -10,5 +10,5 @@
   "homepage": "https://voicecore-docs.fly.dev/getting-started/install",
   "keywords": ["voice", "assistant", "docs", "self-hosted", "installer"],
   "scripts": { "test": "vitest run" },
-  "devDependencies": { "vitest": "5.0.5" }
+  "devDependencies": { "vitest": "5.1.2" }
 }
